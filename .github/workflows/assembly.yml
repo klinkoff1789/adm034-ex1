@@ -220,7 +220,6 @@ jobs:
 
       - name: Deploy truck
         run: |
-          exit 1
           echo "Deploying truck to production"
           cat build/truck.txt
   
