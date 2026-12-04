@@ -219,8 +219,8 @@ jobs:
           path: build/
 
       - name: Deploy truck
-        exit 1
         run: |
+          exit 1
           echo "Deploying truck to production"
           cat build/truck.txt
   
